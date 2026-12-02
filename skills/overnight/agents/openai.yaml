@@ -1,0 +1,4 @@
+interface:
+  display_name: "Overnight 자율 위임"
+  short_description: "취침 전 빠른 합의·권한 잠금·유형별 실행·독립 리뷰·아침 브리핑"
+  default_prompt: "$overnight 지금 작업을 밤새 자율 실행할 수 있게 범위·권한·아침 산출물만 빠르게 합의하고 시작해줘."

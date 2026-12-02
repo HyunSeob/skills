@@ -11,6 +11,7 @@
 | [`keyword-research`](skills/keyword-research/) | 유튜브 제목을 정하기 전에 YouTube · Google 자동완성으로 실제 검색어를 확인합니다 |
 | [`thumbnail-checks`](skills/thumbnail-checks/) | 유튜브 썸네일을 TV · 휴대폰 목록 크기로 미리 보고 원칙대로 점검합니다 |
 | [`himalaya`](skills/himalaya/) | 로컬 Himalaya CLI로 메일을 검색 · 열람하고 첨부, 초안 · 답장 · 발송, 메일 이동 · 읽음 상태를 처리합니다 |
+| [`overnight`](skills/overnight/) | 잠들기 전 AI에게 장시간 · 자율 작업을 맡길 때 빠른 합의, 권한 잠금, 유형별 실행 · 재개, 독립 리뷰, 아침 브리핑까지 묶어 처리합니다 |
 
 각 스킬의 조건 · 필요한 것 · 사용 예는 그 폴더의 `README.md`에 있습니다.
 
