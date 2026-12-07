@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criteria First (기준 먼저)"
+  short_description: "결론·추천을 1턴 보류하고 핵심 판단 기준·딜브레이커·사전 확인 질문부터 합의한 뒤 결정합니다"
+  default_prompt: "$criteria-first 바로 추천하지 말고 내가 스스로 판단할 수 있게 핵심 기준, 딜브레이커, 먼저 확인할 질문부터 정리해줘."
