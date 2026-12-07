@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 리서치"
+  short_description: "메인 맥락 오염 없이 Codex 격리 세션으로 근거 중심 리서치를 수행합니다"
+  default_prompt: "$codex-research 이 주제에 대해 원출처와 반례까지 확인해서 판단에 필요한 근거와 한계를 정리해줘."
